@@ -1,6 +1,6 @@
 # Toka Farid
 
-DevOps & Cloud Engineer and Teaching Assistant at Al Ryada University. Master's researcher exploring machine learning for CI/CD.
+DevOps & Cloud Engineer and Teaching Assistant at Al Ryada University. Master's student in Information Technology at Menoufia University (2024–Present).
 
 ## Tech stack
 
@@ -12,7 +12,7 @@ DevOps & Cloud Engineer and Teaching Assistant at Al Ryada University. Master's 
 
 ## Education
 
-- **Master's in Information Technology**, Menoufia University (2024–Present) — research on intelligent CI/CD failure prediction using ML
+- **Master's student in Information Technology**, Menoufia University (2024–Present)
 - **BSc Information Technology**, King Abdulaziz University — First Class Honors, GPA 3.98/4.00, Top of Class
 - **ITI DevOps Intensive Code Camp** (2023)
 
@@ -28,6 +28,6 @@ Teaching Assistant at Al Ryada University — Computer Networks, Software Engine
 
 ## Current focus
 
-DevOps and cloud engineering, alongside research on applying ML to CI/CD pipelines.
+DevOps and cloud engineering, alongside my Master's studies in Information Technology.
 
 [LinkedIn](https://www.linkedin.com/in/toka-farid/)
